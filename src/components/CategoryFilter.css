@@ -1,0 +1,21 @@
+.category-bar {
+  display: flex;
+  gap: 12px;
+  padding: 20px 50px;
+  flex-wrap: wrap;
+  background: #ffffff;
+}
+
+.category-bar button {
+  padding: 8px 16px;
+  border-radius: 20px;
+  border: 1px solid #ddd;
+  background: white;
+  cursor: pointer;
+}
+
+.category-bar .active {
+  background: #1976d2;
+  color: white;
+  border: none;
+}

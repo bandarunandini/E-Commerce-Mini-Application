@@ -1,0 +1,27 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 50px;
+  background: linear-gradient(90deg, #1976d2, #42a5f5);
+  color: white;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+.navbar h2 {
+  font-size: 26px;
+  letter-spacing: 1px;
+}
+
+.cart {
+  font-size: 16px;
+}
+
+.cart span {
+  background: white;
+  color: #1976d2;
+  padding: 5px 10px;
+  border-radius: 50%;
+  font-weight: bold;
+  margin-left: 8px;
+}
